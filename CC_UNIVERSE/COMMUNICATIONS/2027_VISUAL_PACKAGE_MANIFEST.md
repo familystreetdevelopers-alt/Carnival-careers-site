@@ -45,6 +45,10 @@ Archive register, November 28, 2026.
 
 Reggae North: reported award-presenting role and one-song performance, pending written organizer confirmation. Joint sponsorship fundraising for radio programming and recurring Toronto concert advertising, interviews, original music and ticket promotion; agreed fees/revenue sharing from collected proceeds. Curate GTA car-show organizers and automotive vendors for pre-concert promotional events and approved displays outside Scotiabank Arena and in designated parking areas before and during the concert. Broadcast/filming rights, parking and venue permissions, safety, insurance and signed sponsor terms are required. No booked rights or collected sponsorship is implied. Toronto and Montréal arena plans and six-family C$900/month target follow the November 28 controlling formation; no new revenue or expense is assumed in the aggregate model. Sponsor proceeds remain restricted and G-COdE separately accounted.
 
+## G-COdE commercial communications
+
+All applicable sponsorship proposals (06–10), Document 17 proposed terms, master prospectus and supporting communications must use the [G-COdE commercial structure in the controlling reference](../CONTROLLING_SOURCE_OF_TRUTH_2026-11-24.md#g-code--corporate-sponsorship-and-commercial-activation). Preserve the existing 24-file inventory and protected evidence. Iyana Smith owns social media and PR; Karen Hinds owns all vendor operations. Tier 1 includes the complete city activation and proposed 500-screen network. Use the C$500 snack/arts-and-crafts and C$2,000 commercial entry prices. Present as the current offer without revision language. No G-COdE receipts in Post Oak materials. Binary package contents have not been verified against this structure; do not describe the archive as containing these terms until rebuilt and checked.
+
 ## Publication controls
 
 Public repository contains inventory only. Retain full archive and underlying signed/redacted evidence in access-controlled storage. Do not publish private commercial terms, personal details or confidential underwriting records. No website application changes are authorized by this register.
