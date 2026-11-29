@@ -22,6 +22,42 @@ Before any CC Universe calculation, application, proposal, email, agreement, aut
 - Public repository: retain planning figures only; do not publish private email originals, confidential underwriting records, signatures or undisclosed counterparty terms.
 - Reggae North / Document 17: build on the reported award-presenting and one-song performance opportunity, subject to written confirmation. Jointly raise sponsorship for Reggae North radio programming and recurring Toronto concert promotion through GTA car shows; curate automotive vendors and approved outside-arena/parking-area displays before and during the concert. Obtain broadcast, venue, parking, insurance and sponsor permissions; negotiate fees/revenue sharing and report actual collections. No additional modeled revenue, booking or funding approval is implied. Use the existing Document 17 filename and package position; preserve the historical exhibit and other protected documents. [Package register](COMMUNICATIONS/2027_VISUAL_PACKAGE_MANIFEST.md).
 
+
+## G-COdE — Corporate sponsorship and commercial activation
+
+Global Consumer Outreach, Distribution & Experiences. Unlock Markets. Connect Audiences. Drive Commerce.
+
+Use the following owner-directed commercial structure in all applicable sponsor, vendor, promoter, media, partner and public communications. Present it naturally as the current offer, without revision or update language. Tailor to audience; keep G-COdE separate from Post Oak and financing projections. Do not change the capital model. The proposed delivery allocations are not signed commitments; obtain written scope, rights, cost and availability before selling guaranteed inventory.
+
+### Delivery ownership
+- Carnival Careers: executive production, IP, commercial direction and overall accountability.
+- Iyana Smith / The Smith House: sponsorship acquisition, negotiations, publicity, social media management (strategy, scheduling, publishing, engagement, paid campaigns, influencer coordination, sponsor exposure reporting), pre-event, day-of and post-event campaigns, talent gifting and hospitality coordination. No separate social media manager.
+- Gary Crawford / BBLTV: proposed 500-screen network, retail host recruitment, screen scheduling, business interviews, commercial distribution and connected-TV opportunities. Screen hosts pay nothing. Screen rollout and connected-TV inventory subject to written confirmation.
+- YouProduce Creations: television, cinematography, technical production, commercial production, Hidden Figures, family homeownership, restaurant features, edited sponsor content and recap production.
+- First Class Ent: proposed live event operations, stage production and logistics, subject to identity, credentials and written scope verification; authorized promoters and venues control event rights.
+- Karen Hinds: ALL vendor operations, including recruitment, applications, contracts, collections coordination, booth allocations, floor plans, snack/arts/crafts/commercial/automotive/corporate vendors, product demonstrations, setup, breakdown, compliance and 250-vendor marketplace. No other party owns vendor operations; media and publicity partners support her.
+- Reggae North Radio: proposed radio commercials, interviews, remote broadcasts, ticket promotion and joint sponsorship for radio/car-show concert promotion; Karen Hinds controls automotive vendor curation.
+- Nine Sixteen Entertainment: proposed vertical series and branded entertainment.
+- CaveMan Studios: original music, audio production and commercial soundtracks.
+
+### Vendor packages (CAD)
+Snack vendor $500; arts and crafts vendor $500; commercial marketplace vendor starts at $2,000. Proposed premium vendor $5,000 and corporate exhibitor $10,000, subject to final inventory and approval. Vendor fees are distinct from sponsor-funded screen hosting.
+
+### Cumulative corporate sponsorship tiers (CAD; proposed selling prices)
+| Tier | Price | Incremental deliverables |
+|---|---:|---|
+| 1 Complete City Activation | $25,000 | 500-screen advertising; pre-event, event-day and post-event campaigns; arena concert and commercials; VIP and backstage product placement; celebrity gifting; product distribution; vendor marketplace; public transit; Carnival parade; City Hall; restaurant feature; Hidden Figures; six-family homeownership storytelling; television episode and edited recap. |
+| 2 Radio & Automotive | $50,000 | Tier 1 plus recurring radio commercials, interviews, remote broadcasts, ticket promotions, car-show circuit and approved outdoor/parking automotive exhibitions. |
+| 3 Entertainment & Commerce | $100,000 | Tiers 1–2 plus premium artist campaigns, original branded music, merchandise, enhanced vendor placement, e-commerce and affiliate marketing. |
+| 4 Television & Media | $200,000 | Tiers 1–3 plus dedicated documentary content, enhanced episode integration, vertical series, expanded connected-TV and commercial licensing. |
+| 5 National Partner | $350,000 | Tiers 1–4 plus Toronto and Montréal campaigns and multi-city Canadian advertising, radio, television and vendor expansion. |
+| 6 Global Founding Partner | $500,000 | Tiers 1–5 plus international campaigns, travel/cruise opportunities, category exclusivity opportunities and priority across the 65-city platform. |
+
+### Sponsor-facing offer
+Your brand. Before the event. At the event. Beyond the event. G-COdE connects corporate sponsors with consumers through retail advertising, entertainment, television, radio, culture, product distribution and direct commerce. Our complete city activation begins at C$25,000 and brings together the proposed 500-screen network, arena, transit, Carnival, City Hall, television, restaurant, Hidden Figures and family homeownership storytelling with integrated pre-event, day-of and post-event marketing. Expanded radio, automotive, entertainment, commerce, television, national and global packages are available. Commercial vendors start at C$2,000; snack and arts-and-crafts vendors start at C$500. Each campaign is tailored to agreed deliverables, confirmed inventory, timing, reporting and permissions. Sponsorship purchases commercial exposure, not property equity or investor repayment. No raw footage delivery unless separately agreed.
+
+Preserve signed historical exhibits; no unauthorized outreach, invented commitments or claims of booked rights. Do not contact excluded parties. Use this section for sponsor-facing documents and proposals, vendor outreach, media and event partner communications, and relevant automations. No revision language in recipient-facing copy.
+
 ---
 
 ## Historical November 27 and earlier reference — retained for continuity
