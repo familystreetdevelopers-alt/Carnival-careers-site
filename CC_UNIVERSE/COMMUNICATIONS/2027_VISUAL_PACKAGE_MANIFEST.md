@@ -2,12 +2,12 @@
 
 Archive register, November 28, 2026.
 
-**Status:** Public inventory only. Document 17 has a verified replacement PDF, identified below; the original 24-file ZIP has not been rebuilt or uploaded. The original archive metadata below describes the previous verified archive, not a new archive. Do not treat this manifest as a download location.
+**Status:** Public inventory only. The 24-file communications archive has been rebuilt and verified locally on November 29, 2026. The archive itself is distributed privately, not uploaded to this public repository.
 
-- Archive: `CC_Universe_2027_Visual_Communications_Package.zip`
+- Archive: `CC_Universe_2027_Communications_Package.zip`
 - Files: 24 (18 separate proposal PDFs plus six supporting files)
-- Bytes: 77,834,917
-- SHA-256: `e4e66dfb7c7a3a19f4d263ff78d59433f51bfe52513c6ca79969302368d4dca1`
+- Bytes: 77,880,570
+- SHA-256: `932b33dd030781e5b6a8cb7095a0f7ba100db271c900c6672160ba3df2adfc96`
 - ZIP integrity test: passed.
 
 ## Controlling reference
@@ -33,7 +33,7 @@ Archive register, November 28, 2026.
 15. `01_Separate_Proposals/14_Startup_Lender_Canada_Without_Real_Estate.pdf`
 16. `01_Separate_Proposals/15_Startup_Lender_Real_Estate_Only.pdf`
 17. `01_Separate_Proposals/16_Accounts_Receivable_Tandem.pdf`
-18. `01_Separate_Proposals/17_Integrated_2027_Deal_Memo_Signatures_Redacted.pdf` — controlling replacement: 30 pages; 386,867 bytes; SHA-256 `5b77917859846eb594394406904a2ad3d9c38acbfd74155b8c9b01867690621d`. Same filename and inventory position; no additional document. Replacement PDF verified locally November 28, 2026; insertion into the original ZIP remains pending access to that archive.
+18. `01_Separate_Proposals/17_Integrated_2027_Deal_Memo_Signatures_Redacted.pdf` — 30 pages; 362,482 bytes; SHA-256 `13d549a0f4a2f90f88130008688e8e0d11554b8fb6e9cfa28ce6925a7ef99fb0`. Same filename and inventory position. Historical exhibit pages 19–30 render identically to original.
 19. `02_Master_Prospectus/Master_Development_Prospectus.pdf`
 20. `03_Enterprise_Context/CC_Universe_Integrated_Investment_Presentation.pdf`
 21. `04_Agreements_and_Evidence/Carnival_Careers_FROM_ORIGINAL_WITHOUT_REAL_ESTATE.pdf`
@@ -47,7 +47,7 @@ Reggae North: reported award-presenting role and one-song performance, pending w
 
 ## G-COdE commercial communications
 
-All applicable sponsorship proposals (06–10), Document 17 proposed terms, master prospectus and supporting communications must use the [G-COdE commercial structure in the controlling reference](../CONTROLLING_SOURCE_OF_TRUTH_2026-11-24.md#g-code--corporate-sponsorship-and-commercial-activation). Preserve the existing 24-file inventory and protected evidence. Iyana Smith owns social media and PR; Karen Hinds owns all vendor operations. Tier 1 includes the complete city activation and proposed 500-screen network. Use the C$500 snack/arts-and-crafts and C$2,000 commercial entry prices. Present as the current offer without revision language. No G-COdE receipts in Post Oak materials. Binary package contents have not been verified against this structure; do not describe the archive as containing these terms until rebuilt and checked.
+All applicable sponsorship proposals (06–10), Document 17 proposed terms, master prospectus and supporting communications must use the [G-COdE commercial structure in the controlling reference](../CONTROLLING_SOURCE_OF_TRUTH_2026-11-24.md#g-code--corporate-sponsorship-and-commercial-activation). Preserve the existing 24-file inventory and protected evidence. Iyana Smith owns social media and PR; Karen Hinds owns all vendor operations. Tier 1 includes the complete city activation and proposed 500-screen network. Use the C$500 snack/arts-and-crafts and C$2,000 commercial entry prices. Present as the current offer without revision language. No G-COdE receipts in Post Oak materials. Rebuilt archive: 00, 06–10, 17, master prospectus and START_HERE.html incorporate audience-appropriate commercial scope. Protected agreements, integrated investment presentation, financing documents and model are byte-for-byte unchanged. Existing financial scenarios are retained, not newly underwritten; no additional modeled revenue or sponsor commitment. ZIP integrity and page rendering checked.
 
 ## Publication controls
 
