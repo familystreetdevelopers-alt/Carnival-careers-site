@@ -2,7 +2,7 @@
 **November 30, 2026 — current owner-directed planning control.**
 
 ## 0. Mandatory current formation
-The private owner-designated CC Truth archive is the only current communications package. Use the existing filenames and workbook, not earlier figures or versions. Preserve all 30 operating rules, signed historical exhibits, IP and protected historical presentation. Never publish private records or contact lists here.
+The private owner-designated CC Truth archive is the only current communications package. Use the existing filenames and workbook, not earlier figures or versions. Preserve all 30 operating rules, signed historical exhibits and IP. The integrated investment presentation in the existing CC Truth archive must use the current workbook and first-money-only strategy; its previously protected historical version no longer controls active solicitations. Never publish private records or contact lists here.
 
 - For-profit 65-city integrated property ownership, arena concert, episode, transit, civic, Carnival and food program; acquire, develop and hold, no speculative flips.
 - Six tenant-owner households, three existing apartments, one garage conversion and two garden suites subject to legal approval; target C$900 monthly mortgage, C$105,000 qualifying household income. The current portfolio comprises Toronto Alicewood, Montreal, Calgary, Port Coquitlam, Jamaica owned-land CaveMansion, Trinidad existing income property, Ghana CaveMansion. Superseded properties excluded.
