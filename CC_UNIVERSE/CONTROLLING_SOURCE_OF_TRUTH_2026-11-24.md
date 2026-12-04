@@ -153,3 +153,6 @@ Carry the campaign into each event’s photography budget, ticket plan, producti
 
 ---
 **Source:** Verified private CC Universe reference page, saved November 24, 2026. The public version omits personal no-contact identities and other private material. Last source reconciliation is not proof that all described proposed deals closed.
+
+## Court and legal work — December 4, 2026
+Start each matter with the jurisdiction, latest operative order, desired remedy and next deadline. For each proposed claim, identify who did what, in what capacity, the right and statutory authority involved, the dated evidence, and any jurisdictional, immunity or limitation issue. Lead with the strongest supported challenge and address adverse authority. Verify the filing fee, eligibility for fee relief and the order granting or denying it. Track amendments, summons issuance, authorized service method, return of service, defects and cure deadlines for each defendant. Record precisely what each motion decided, the final disposition and any appeal. Apply the rules of the actual forum. Protect children’s identities and residential service addresses.
