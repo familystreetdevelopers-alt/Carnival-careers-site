@@ -1,7 +1,7 @@
 # CC UNIVERSE — MASTER CONTROLLING SOURCE OF TRUTH
 **December 4, 2026 — current owner-directed planning control.**
 
-## Our Truth
+## Founding narrative — editorial draft pending owner approval
 
 Carnival Careers begins with a question about Monday morning. After the parade and concert, what do the people who made them possible take home? The 65-city format follows the makers from the streetcar, City Hall, Mas band, restaurant and arena into their working lives. Toronto is where we intend to prove that connection for six tenant-owner households. Each participant should be able to trace their work through the credit, contract and payment. Each family should be able to understand its route to ownership. Our measure is what people can still call theirs after the cameras leave.
 
@@ -172,3 +172,7 @@ Start each matter with the jurisdiction, latest operative order, desired remedy 
 ## Belize participant option — December 4, 2026
 Offer a voluntary Belize residency screening pathway to interested tenant-owners older than 45. The Belize Tourism Board’s Qualified Retirement Program (QRP) is a researched possible route. The owner’s referenced Belize transcript remains outstanding. Screen privately for individual opt-in, age, eligible nationality, evidence of qualifying foreign retirement funds, a written undertaking to deposit the required funds in Belize, security clearance and ability to spend 30 consecutive days there each year. BTB publishes a minimum age of 40. Verify the applicable US$2,000 monthly or US$24,000 annual equivalent and the applicant’s income source with BTB. A projected Canadian workforce salary alone does not document qualifying funds. Before travel, check Canadian occupancy, employment and financing obligations. Preserve all six Alicewood households, the approved acquisition stack and investor model. Belize is an optional personal residency pathway. Intake status: no confirmed applicant or submission.
 Program and application documents: https://www.belizetourismboard.org/programs-events/retirement-program/
+
+
+## Department records and founder attribution
+For every department and transaction, retain who owns the decision, who performs the work, what is delivered, where, when, why, how it is funded, amounts and currency, dependencies, authority, evidence, status and next action. Retrieve the controlling source and current private workbook when quoting figures. Identify missing variables explicitly. Preserve the founder’s own words separately from editorial interpretations; material presented in his voice requires his approval before external use.
