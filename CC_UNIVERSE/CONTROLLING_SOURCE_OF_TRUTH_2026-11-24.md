@@ -1,6 +1,10 @@
 # CC UNIVERSE — MASTER CONTROLLING SOURCE OF TRUTH
 **December 4, 2026 — current owner-directed planning control.**
 
+## Our Truth
+
+Carnival Careers begins with a question about Monday morning. After the parade and concert, what do the people who made them possible take home? The 65-city format follows the makers from the streetcar, City Hall, Mas band, restaurant and arena into their working lives. Toronto is where we intend to prove that connection for six tenant-owner households. Each participant should be able to trace their work through the credit, contract and payment. Each family should be able to understand its route to ownership. Our measure is what people can still call theirs after the cameras leave.
+
 ## Permanent formation-first operating constitution — owner approval December 4, 2026
 
 This governing layer applies to all departments, every city and every transaction; it supplements the existing 30 rules without deleting them. Formation is a 100% documented gate before asset acquisition, substantive investor deployment or binding operating commitments. Separately authorized formation-only funding may be held in counsel-controlled escrow, subject to lawful investor onboarding and approved expense limits. No claim of completed legal formation is made.
