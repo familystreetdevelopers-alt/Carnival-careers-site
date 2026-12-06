@@ -1,6 +1,13 @@
 # CC UNIVERSE — MASTER CONTROLLING SOURCE OF TRUTH
 **December 4, 2026 — current owner-directed planning control.**
 
+## Application video · owner direction, December 6, 2026
+
+For every Carnival Careers application that requests a video, use Hopeton’s supplied `mine.mp4` exactly as delivered. This is the sole approved application video across project storage and application workflows. Never search for, generate, substitute, or submit another video unless Hopeton explicitly replaces this instruction. If a form cannot accept this file or its viewing link, leave that form pending and continue with another eligible application.
+
+[Approved video on Google Drive](https://drive.google.com/file/d/1sGapHjMEENfoNvTSC2EnI4OajG2Zrg0T/view?usp=drivesdk)  
+SHA-256 `141a7ac3b865d11c69229f9eca6689e4e00cf89780b9de425bd90ba797011fc4` · 45,153,936 bytes · 96.17 seconds.
+
 ## Founding narrative — editorial draft pending owner approval
 
 Carnival Careers begins with a question about Monday morning. After the parade and concert, what do the people who made them possible take home? The 65-city format follows the makers from the streetcar, City Hall, Mas band, restaurant and arena into their working lives. Toronto is where we intend to prove that connection for six tenant-owner households. Each participant should be able to trace their work through the credit, contract and payment. Each family should be able to understand its route to ownership. Our measure is what people can still call theirs after the cameras leave.
