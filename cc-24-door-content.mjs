@@ -161,3 +161,32 @@ for(const n of ["index.html","capital-execution.html","global-property-stack.htm
  for(const x of ["4,891,000","24","Alicewood","Calgary","Edmonton"])assert(h.includes(x),n+" missing "+x);
 }
 console.log(JSON.stringify({event:"CC_24_DOOR_CONTENT_ONLY_PREVIEW",version,changedPages:records,productionPromotion:false}));
+
+// Apply the Project page typography after content generation.
+{
+ const page=read("index.html");
+ const style=`<style id="cc-project-reading-size">
+/* Project reading sizes, including panels inserted after page load. */
+#page-project{font-size:clamp(1.125rem,1rem + .3vw,1.25rem);overflow-wrap:anywhere}
+#page-project p:not(.project-lead):not(.project-sub):not(.project-hero p),
+#page-project li,#page-project .project-form :is(input,select,textarea,button){
+ font-size:clamp(1.125rem,1rem + .3vw,1.25rem)!important;line-height:1.6
+}
+#page-project .project-sub,#page-project .project-hero p{font-size:clamp(1.25rem,1.1rem + .65vw,1.75rem);line-height:1.5}
+#page-project :is(small,.project-eyebrow,.project-chip,.project-n,.project-step b,.project-metric span,.project-note,.cc-stewardship-kicker){
+ font-size:1rem!important;line-height:1.45;letter-spacing:.055em
+}
+#page-project :is(.project-step,.project-lane,.project-pro) h3{font-size:1.375rem;line-height:1.25}
+#page-project a{font-size:1.125rem;line-height:1.45;white-space:normal;max-width:100%}
+#page-project :is(.project-flow,.project-lanes,.project-pros,.project-numbers){grid-template-columns:repeat(auto-fit,minmax(min(100%,14rem),1fr))}
+#page-project .project-fields>*{min-width:0}
+@media(max-width:40rem){
+ #page-project .project-drop>summary{padding:18px 14px;gap:9px}
+ #page-project .project-inside{padding-inline:14px}
+ #page-project .project-wrap{padding-inline:12px}
+ #page-project .project-fields{grid-template-columns:minmax(0,1fr)}
+}
+</style>`;
+ assert(page.includes('</head>') && page.includes('id="page-project"'));
+ fs.writeFileSync(path.join(dist,'index.html'),page.replace('</head>',style+'\n</head>'));
+}
