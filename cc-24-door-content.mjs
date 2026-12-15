@@ -167,7 +167,7 @@ console.log(JSON.stringify({event:"CC_24_DOOR_CONTENT_ONLY_PREVIEW",version,chan
  const page=read("index.html");
  const style=`<style id="cc-project-reading-size">
 /* Project reading sizes, including panels inserted after page load. */
-#page-project{font-size:clamp(1.125rem,1rem + .3vw,1.25rem);overflow-wrap:anywhere}
+#page-project{font-size:clamp(1.125rem,1rem + .3vw,1.25rem);overflow-wrap:normal}
 #page-project p:not(.project-lead):not(.project-sub):not(.project-hero p),
 #page-project li,#page-project .project-form :is(input,select,textarea,button){
  font-size:clamp(1.125rem,1rem + .3vw,1.25rem)!important;line-height:1.6
@@ -185,6 +185,37 @@ console.log(JSON.stringify({event:"CC_24_DOOR_CONTENT_ONLY_PREVIEW",version,chan
  #page-project .project-inside{padding-inline:14px}
  #page-project .project-wrap{padding-inline:12px}
  #page-project .project-fields{grid-template-columns:minmax(0,1fr)}
+}
+/* Keep currency tokens intact and allocate full columns for amounts. */
+#page-project,#page-project :is(p,li,td,th,strong,b,.project-metric,.project-step,.project-lane,.project-pro),
+#cc-capital65-current,#cc-siriusxm-merged .cc-clear-kpis{
+ overflow-wrap:normal;word-break:normal;hyphens:none
+}
+#page-project :is(.project-numbers,.kpi,.cc-whole-grid),
+#cc-siriusxm-merged .cc-clear-kpis{
+ grid-template-columns:repeat(auto-fit,minmax(min(100%,17rem),1fr))!important
+}
+#cc-siriusxm-merged .cc-clear-kpis b,
+#cc-capital65-current table tr>:is(:nth-child(2),:nth-child(3)){
+ white-space:nowrap!important;font-variant-numeric:tabular-nums
+}
+#cc-capital65-current .cc-capital65-table-wrap{max-width:100%;overflow-x:auto}
+#cc-capital65-current table{table-layout:auto;min-width:48rem}
+#cc-capital65-current table tr>:is(:nth-child(2),:nth-child(3)){
+ width:1%;padding-inline:1rem;text-align:right
+}
+#cc-capital65-current :is(td,th){overflow-wrap:normal!important;word-break:normal!important}
+@media(max-width:52rem){
+ #cc-capital65-current{padding-inline:clamp(12px,3vw,20px)}
+ #cc-capital65-current table,#cc-capital65-current tbody{display:block;min-width:0;width:100%}
+ #cc-capital65-current thead{position:absolute;width:1px;height:1px;clip-path:inset(50%);overflow:hidden}
+ #cc-capital65-current tr{display:block;padding:12px 0;border-bottom:1px solid #796657}
+ #cc-capital65-current table tr>:is(td,th):nth-child(n){display:block;width:100%;box-sizing:border-box;padding:6px 8px;border:0;text-align:left}
+ #cc-capital65-current table tr>:first-child{font-weight:800;color:#f2c27e}
+ #cc-capital65-current table tbody tr>:is(td,th):is(:nth-child(2),:nth-child(3)){display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 14px}
+ #cc-capital65-current tbody tr>:nth-child(2)::before{content:"Purchase"}
+ #cc-capital65-current tbody tr>:nth-child(3)::before{content:"Construction"}
+ #cc-capital65-current tbody tr>:is(:nth-child(2),:nth-child(3))::before{color:#f2c27e;font-weight:600;font-size:1rem}
 }
 </style>`;
  assert(page.includes('</head>') && page.includes('id="page-project"'));
