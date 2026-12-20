@@ -1,3 +1,15 @@
+# CC UNIVERSE — CURRENT BASELINE CONTROL | 2026-12-19
+
+**Owner direction, December 19, 2026: this is the new project baseline.** Before undertaking any CC Universe task, retrieve the original owner-designated 12-page December 19, 2026 investment prospectus and the subsequent December 19 owner-corrected team and operating record from the authorized private archive. The consolidated private archive is titled “CC UNIVERSE MASTER CONTROLLING BASELINE — DECEMBER 19, 2026 — Original 12-page prospectus + corrected roster + full rehearsal”. It includes the original prospectus and complete rehearsal; contact records and private evidence must not be published in this repository.
+
+All property schedules, financial figures, partner roles, artist lineups and operational assumptions in the dated material below are **historical wherever superseded**. Never revive an older property stack or reconstruct a current figure from older chat or presentations. Latest explicit owner changes govern prospectively; retain signed historical exhibits and all unaffected standing rules. The December 19 prospectus is a planning baseline, not evidence of funding, a balanced repayment plan or signed contracts. Verify actual current workbook, executed agreements, receipts and outstanding conditions before certifying financial results or external commitments. Toronto is the flagship launch of the full model, not a test. The immediate legal priority is formalizing collaborator commitments and LOIs for financier review, subject to approval. No private roster, private financial evidence or contact details are published here.
+
+The private Drive archive is not currently writable through the connected access, and the private email archive is the confirmed storage fallback. Do not claim Drive synchronization has occurred. Do not disclose private archive message IDs publicly.
+
+---
+
+## Retained earlier project record — reference only where not superseded
+
 # CC UNIVERSE — MASTER CONTROLLING SOURCE OF TRUTH
 **December 4, 2026 — current owner-directed planning control.**
 
