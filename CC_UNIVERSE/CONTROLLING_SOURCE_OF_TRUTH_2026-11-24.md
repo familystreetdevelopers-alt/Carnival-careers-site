@@ -1,5 +1,9 @@
 # CC UNIVERSE — CURRENT BASELINE CONTROL | 2026-12-22
 
+## Project Avengers MOU v3.0 • Owner revision December 22, 2026
+
+For MOU, production-scope, contractor governance or Bahamas spending discussions, also retrieve the private working archive draft titled “PRIVATE ARCHIVE | Project Avengers MOU v3.0 | December 22, 2026 | MYC presentation and approval controls”. The revised MOU supersedes v2.1, incorporates the supplied presentation and owner-directed production participation, travel requirements and proposed approval hierarchy. The financial baseline v1.9 is retained provisionally; no unpriced incremental expense has been treated as approved. Use the private records to verify the scope and figures; obtain the itemized budget, travel quotes, and written approval before committing any funds. No private identities, contact information or financial evidence should be published here. Proposed roles are not accepted mandates; the MOU remains nonbinding.
+
 ## v1.9 • Owner revision effective December 22, 2026
 
 Before all new work, retrieve the latest private working archive draft titled “PRIVATE ARCHIVE | CC Universe v1.9 | December 22, 2026 | Bahamas campaign and reconciled investor terms”. Read the revised prospectus, complete rehearsal, Bahamas campaign page and nonbinding MOU. The updated, owner-reported Bahamas requirement and recalculated funding and repayment terms supersede all prior campaign figures. The C$900,000 investor profit target within 12 months remains unchanged. Use the verified private archive figures rather than reconstructing them from historical material. Earlier versions remain historical evidence. Do not publish personal, confidential or underlying financial evidence here. Written campaign allocation and approvals remain pending; neither a budget projection nor an MOU is a funding commitment.
