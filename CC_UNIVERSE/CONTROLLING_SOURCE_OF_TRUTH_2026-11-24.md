@@ -1,5 +1,9 @@
 # CC UNIVERSE — CURRENT BASELINE CONTROL | 2026-12-22
 
+## MOU v3.0 distribution quarantine • Owner direction December 22, 2026
+
+Before sharing MOU v3.0, retrieve the private working draft “PRIVATE CONTROL | Project Avengers distribution quarantine — December 22, 2026”. Restrict distribution to verified eligible first-/second-tier recent collaborators; obey the recipient-specific hold until the required signature and owner release are verified. Do not reuse an old group draft, CC/BCC an excluded person, or forward around the hold. Keep historic versions and delivery records private; do not publish names, addresses or private signature records here.
+
 ## Project Avengers MOU v3.0 • Owner revision December 22, 2026
 
 For MOU, production-scope, contractor governance or Bahamas spending discussions, also retrieve the private working archive draft titled “PRIVATE ARCHIVE | Project Avengers MOU v3.0 | December 22, 2026 | MYC presentation and approval controls”. The revised MOU supersedes v2.1, incorporates the supplied presentation and owner-directed production participation, travel requirements and proposed approval hierarchy. The financial baseline v1.9 is retained provisionally; no unpriced incremental expense has been treated as approved. Use the private records to verify the scope and figures; obtain the itemized budget, travel quotes, and written approval before committing any funds. No private identities, contact information or financial evidence should be published here. Proposed roles are not accepted mandates; the MOU remains nonbinding.
