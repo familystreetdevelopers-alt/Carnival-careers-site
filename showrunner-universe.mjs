@@ -72,6 +72,9 @@ const cards = sources.map(([name,topic,url])=>{
   const id = "watch-"+name.toLowerCase().replace(/[^a-z0-9]+/g,"-");
   return `<article id="${id}"><a class="outbound" data-lane="creator" href="https://${url}" target="_blank" rel="noopener">${name} ↗<small>${topic}</small></a><button type="button" aria-label="Copy Carnival Careers link for ${name}">Copy link</button></article>`;
 });
+// Public portfolio URLs only. Never insert unvalidated text into the inline script.
+const handles=fs.readFileSync("creator-portfolios.txt","utf8").trim().split(/\s+/);
+if(handles.some(h=>!/^[a-zA-Z][a-zA-Z._-]{1,64}$/.test(h)) || new Set(handles.map(h=>h.toLowerCase())).size!==handles.length)throw new Error("Invalid or duplicate creator handle");
 const hub = `<section id="creator-picks" aria-labelledby="cc-picks-title">
 <style>
 #creator-picks{background:#201525;color:white;padding:clamp(18px,4vw,42px);border-radius:24px;margin:0 0 28px;scroll-margin-top:125px}
@@ -93,6 +96,60 @@ const hub = `<section id="creator-picks" aria-labelledby="cc-picks-title">
 <p>Look for new Carnival Careers collaborations here after release. Use “Copy link” to share a pick on this page.</p>
 <div class="pick-grid">${cards.slice(0,3).join("")}</div>
 <details><summary>Explore ${cards.length-3} more picks</summary><div class="pick-grid">${cards.slice(3).join("")}</div></details>
+<div id="creator-directory">
+<style>
+#creator-directory{margin-top:26px;border-top:1px solid #ffffff50;padding-top:24px;scroll-margin-top:126px;color:white}
+#creator-directory h3{color:white;margin:0;font-size:clamp(22px,3vw,34px)}
+#creator-directory input{padding:12px 14px;border-radius:12px;color:#201525;background:white;border:0;width:100%;box-sizing:border-box;font-size:16px}
+#creator-directory .pick-grid article{min-width:0;overflow-wrap:anywhere}
+#creator-directory .pager{display:flex;gap:14px;align-items:center;flex-wrap:wrap;margin:10px 0}
+#creator-directory .pager button{border:1px solid #ffffff60;border-radius:20px;text-decoration:none;padding:10px 15px;margin:0}
+#creator-directory button:disabled{opacity:.5;cursor:default}
+</style>
+<h3>${handles.length.toLocaleString("en-US")} creator portfolios</h3>
+<p>Find filmmakers and studios by their Tongal handles. Each link opens a public portfolio on Tongal.</p>
+<label for="pick-search">Search portfolios</label>
+<input id="pick-search" type="search" placeholder="Try a name, studio or films" maxlength="80" autocomplete="off">
+<div class="pager"><button type="button" id="pick-back">Previous</button><button type="button" id="pick-next">Next</button><button type="button" id="pick-random">Surprise me</button><span id="pick-total" aria-live="polite"></span></div>
+<div class="pick-grid" id="pick-results"></div>
+</div>
+<script>
+(()=>{
+ const handles=${JSON.stringify(handles.join(" "))}.split(" ");
+ const get=id=>document.getElementById(id);
+ const search=get("pick-search"),grid=get("pick-results"),back=get("pick-back"),next=get("pick-next");
+ const clean=s=>s.toLowerCase().replace(/[^a-z]/g,"");
+ let start=0, list=handles;
+ const size=12;
+ function display(){
+   const last=Math.min(start+size,list.length);
+   back.disabled=start===0;next.disabled=last>=list.length;
+   get("pick-total").textContent=list.length?(start+1)+"–"+last+" of "+list.length.toLocaleString("en-US"):"No matches. Try a shorter name.";
+   grid.replaceChildren();
+   for(const handle of list.slice(start,last)){
+     const card=document.createElement("article"),link=document.createElement("a"),copy=document.createElement("button");
+     card.id="portfolio-"+handle;
+     link.href="https://tongal.com/portfolio/"+encodeURIComponent(handle);
+     link.target="_blank";link.rel="noopener";link.textContent=handle+" ↗";
+     copy.type="button";copy.textContent="Copy link";copy.setAttribute("aria-label","Copy Carnival Careers link for "+handle);
+     card.append(link,copy);grid.append(card);
+   }
+ }
+ const shared=new URLSearchParams(location.search).get("portfolio");
+ if(location.hash==="#creator-directory" && handles.includes(shared)){
+   list=[shared,...handles.filter(h=>h!==shared)];
+ }
+ search.oninput=()=>{
+   const term=clean(search.value);
+   list=term?handles.filter(h=>clean(h).includes(term)):handles;
+   start=0;display();
+ };
+ back.onclick=()=>{start=Math.max(0,start-size);display()};
+ next.onclick=()=>{if(start+size<list.length)start+=size;display()};
+ get("pick-random").onclick=()=>{start=Math.floor(Math.random()*Math.ceil(list.length/size))*size;display()};
+ display();
+})();
+</script>
 <script>
 (()=>{
  const root=document.getElementById("creator-picks");
@@ -117,12 +174,13 @@ const hub = `<section id="creator-picks" aria-labelledby="cc-picks-title">
  }
  reveal();window.addEventListener("DOMContentLoaded",land);window.addEventListener("hashchange",land);
  root.addEventListener("click",async e=>{
-   const btn=e.target.closest("button");if(!btn)return;
+   const btn=e.target.closest("button");if(!btn||!btn.closest("article"))return;
    const url=new URL("/",location.origin);
    url.searchParams.set("utm_source","creator_share");
    url.searchParams.set("utm_medium","referral");
    url.searchParams.set("utm_content",btn.parentElement.id);
    url.hash=btn.parentElement.id;
+   if(btn.parentElement.id.startsWith("portfolio-")){url.searchParams.set("portfolio",btn.parentElement.id.slice(10));url.hash="creator-directory";}
    try{await navigator.clipboard.writeText(url.href);btn.textContent="Copied!";setTimeout(()=>btn.textContent="Copy link",2000)}
    catch{prompt("Copy this link",url.href)}
  });
