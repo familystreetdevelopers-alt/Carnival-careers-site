@@ -91,7 +91,65 @@ const hub = `<section id="creator-picks" aria-labelledby="cc-picks-title">
 #creator-picks button{background:none;color:#66ebce;cursor:pointer;border:0;text-decoration:underline;padding:10px 0;font-size:14px;margin-top:auto}
 </style>
 <h2 id="cc-picks-title">Creator picks</h2>
-<p>Explore Caribbean talent, short films and life behind the camera. These independent picks open at the source. A listing doesn’t imply a partnership.</p>
+<p>Watch 28 videos from five channels here. Choose a video and press play. Portfolio links below open at the source. Listings don’t imply a partnership.</p>
+<div id="creator-player">
+<style>
+#creator-player{scroll-margin-top:125px;margin:18px auto 28px}
+#creator-player .screen{display:grid;grid-template-columns:minmax(0,2fr) minmax(240px,1fr);gap:16px}
+#creator-player iframe{display:block;width:100%;height:auto;min-height:200px;aspect-ratio:16/9;border:0;background:black;border-radius:12px}
+#creator-player .queue{overflow:auto;max-height:440px;border:1px solid #ffffff40;border-radius:12px}
+#creator-player .queue button{display:block;width:100%;padding:14px;text-align:left;text-decoration:none;border-bottom:1px solid #ffffff25;color:#fff;line-height:1.4;white-space:normal}
+#creator-player .queue button[aria-pressed=true]{background:#412e4a;box-shadow:inset 4px 0 #ffd15d}
+#creator-player .queue button:hover{background:#513959}
+#creator-player b{display:block;color:#ffd15d}
+#creator-player h3{font-size:20px;color:white;margin:14px 0;line-height:1.3}
+#creator-player .actions{display:flex;gap:16px;align-items:center;flex-wrap:wrap;font-size:14px}
+@media(max-width:800px){#creator-player .screen{grid-template-columns:minmax(0,1fr)}#creator-player .queue{max-height:225px}}
+</style>
+<div class="screen">
+<div><iframe title="Creator video" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+<h3 aria-live="polite"></h3>
+<div class="actions"><button type="button" id="cc-next-film">Next video →</button><button type="button" id="cc-share-film">Copy link</button><a target="_blank" rel="noopener">Open on YouTube ↗</a></div></div>
+<div class="queue" role="group" aria-label="Choose a video"></div></div>
+<script>
+(()=>{
+ const films=[["MAerst5LZxM","Bobby Media","How to Film Soccer Cinematically"],["HQ29GAYa_Jk","Creator Camp","Movies That Make You Feel Something"],["Pu1pQiIcW2M","filmmakersworld","Twisters Movie - Exclusive behind the scenes"],["ZcDdt0i7I5E","James Reader","I Wanted These Photos to Feel Like a Movie"],["qNzHvGqYfzk","Creator Camp","We Tried Touring a Movie Like a Band for 30 Days | Two Sleepy People"],["AEZl5nWzNkE","Bobby Media","How to Film Basketball Cinematically"],["xsRcq1W1kUU","filmmakersworld","Behind the scenes of “WINGS & WHEELS” ⚡️ Where sky and earth meld into one."],["rlqwiLE0iZA","Creator Camp","How The Next $100M Filmmakers Are Coming From Youtube | Kane Parsons & Wesley Wang At Camp Film Fest"],["jmgqkm2oU5I","MonarchAndrosa","STARDEW VALLEY: FIGHT FOR THE BRAINCELL"],["ZbIbDPy9iig","filmmakersworld","Constellation Live with director Michelle MacLaren, dop Markus Forderer, and Martin Goeres. Part1"],["2CarnN9SNZM","James Reader","Ranking Every Canon RF Lens Under £1,000"],["9BuCnF8LFWA","James Reader","DxO PhotoLab 10 Finally Adds What I've Been Waiting For"],["sj4wfgf9Xis","James Reader","Did Hasselblad Just Release a Masterpiece? – XCD 65E"],["k9EHieAE4No","James Reader","Canon RF 45mm F1.2 – The Honeymoon Is Over (1 Year Later)"],["gO5l4gRRo5k","James Reader","I Switched To The Sony FX5 For A Week (Canon User)"],["upQJQvZmzMw","Creator Camp","Two Sleepy People | TEASER"],["xI3pH4X1ZcU","Creator Camp","Two Sleepy People | Official Trailer (2026)"],["8HHjL-qzB4w","Creator Camp","Walking Away From the Dream Job..."],["cVlhE3DmjlY","MonarchAndrosa","LUCKIEST APOCALYPSE 3 GAME EVER | Phasmophobia Hardest In-Game Challenge Full Playthrough"],["QiodBLh6SeE","MonarchAndrosa","Phasophobia is broken by Alan Wake"],["6S-Zg34ndws","MonarchAndrosa","THE BURP OF DEATH - Phasmophobia"],["TI1jmTUSS2A","Bobby Media","Cinematic Soccer Short | Sony Fx6"],["Ygv6yce0l2o","Bobby Media","Cinematic Soccer Short | Sony Fx6"],["Sq6Y2Pbbb1U","Bobby Media","The Sports Videography Gear I Recommend"],["Gycg-LY45wk","Bobby Media","Camera Operation for Sports Videography"],["_ftggNGLJbA","filmmakersworld","Cine Gear 2024 - Live with Ted Sim, President of Aputure - part.2"],["ZqaymmUo8Bc","filmmakersworld","Cine Gear 2024 - Live with Ted Sim, President of Aputure - part.1"],["Hj8kbPJjWro","filmmakersworld","Constellation Live with director Michelle MacLaren, dop Markus Forderer, and Martin Goeres. Part2"]];
+ const box=document.getElementById('creator-player'), frame=box.querySelector('iframe'), queue=box.querySelector('.queue');
+ let current=0,visible=false;
+ function mount(){
+   if(visible && box.closest('.page').classList.contains('active')){
+     const url='https://www.youtube-nocookie.com/embed/'+films[current][0]+'?playsinline=1';
+     if(frame.src!==url)frame.src=url;
+   }
+ }
+ function select(i,focus=false){
+   current=i;
+   const [id,name,title]=films[i];
+   frame.title=name+' — '+title;
+   box.querySelector('h3').textContent=frame.title;
+   box.querySelector('a').href='https://www.youtube.com/watch?v='+id;
+   Array.from(queue.children).forEach((btn,j)=>btn.setAttribute('aria-pressed',String(j===i)));
+   const item=queue.children[i];
+   queue.scrollTop+=item.getBoundingClientRect().top-queue.getBoundingClientRect().top-1;
+   mount();
+   if(focus){box.scrollIntoView({block:'start'});frame.focus({preventScroll:true})}
+ }
+ films.forEach((row,i)=>{
+   const btn=document.createElement('button'),label=document.createElement('b');
+   btn.type='button';label.textContent=(i+1)+' / '+row[1];
+   btn.append(label,document.createTextNode(row[2]));btn.onclick=()=>select(i,true);queue.append(btn);
+ });
+ select(Math.max(0,films.findIndex(r=>r[0]===new URLSearchParams(location.search).get('clip'))));
+ new IntersectionObserver(entries=>{visible=entries[0].isIntersecting;if(visible){mount();const item=queue.children[current];queue.scrollTop+=item.getBoundingClientRect().top-queue.getBoundingClientRect().top-1}},{rootMargin:'200px'}).observe(box);
+ new MutationObserver(()=>{if(!box.closest('.page').classList.contains('active'))frame.removeAttribute('src');else mount()}).observe(box.closest('.page'),{attributes:true,attributeFilter:['class']});
+ box.querySelector('#cc-next-film').onclick=()=>select((current+1)%films.length,true);
+ box.querySelector('#cc-share-film').onclick=async e=>{
+   const btn=e.currentTarget,url=new URL('/',location.origin);
+   url.searchParams.set('clip',films[current][0]);url.searchParams.set('utm_source','creator_share');url.hash='creator-player';
+   try{await navigator.clipboard.writeText(url.href);btn.textContent='Copied!';setTimeout(()=>btn.textContent='Copy link',1800)}catch{prompt('Copy video link',url.href)}
+ };
+})();
+</script></div>
 <a href="https://www.youtube.com/@famstreet3162" class="outbound" data-lane="fam-street" target="_blank" rel="noopener">Watch Fam Street on YouTube ↗</a>
 <p>Look for new Carnival Careers collaborations here after release. Use “Copy link” to share a pick on this page.</p>
 <div class="pick-grid">${cards.slice(0,3).join("")}</div>
