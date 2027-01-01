@@ -3,7 +3,7 @@ const channels=[
 'UCR-TEpbIvzwc55xbntjEehw','UCX4eLIPKvO4Fr9gKG5q2v5Q','UCxzOCsfOU-ZVeNYX4K8aj2g',
 'UCqISR0F9-nCth-V2r4Qy75Q','UC1Ga-Hv1-dLz9zoAz81d9tA','UCeCv4yMwEj4axO4c_0Nr6ng','UC1_E8NeF5QHY2dtdLRBCCLA','UCFsB6ruUukbK9KYuPIRFH7Q'
 ];
-const topics=['("spirituality" OR "spiritual traditions" OR "ancestral wisdom" OR "interfaith" OR "faith communities" OR "meditation")','("innovation" OR "clean energy" OR "technology" OR "entrepreneurship" OR "cooperative housing" OR "future of work")'];
+const topics=['("spirituality" OR "spiritual" OR "ancestral wisdom" OR "interfaith" OR "faith" OR "meditation" OR "Rastafari" OR "Kwanzaa")','("innovation" OR "clean energy" OR "technology" OR "entrepreneurship" OR "cooperative housing" OR "future of work")'];
 const audience='("Caribbean" OR "African diaspora" OR "Black community" OR "Black Canadians" OR "Jamaica" OR "Trinidad" OR "Ghana" OR "Nigeria" OR "Black churches")';
 const relevance=/carnival|soca|dancehall|afrobeats|diaspora|reggae|caribbean|trinidad|jamaica|black (culture|community|canadian)|african culture|bacchanal|caribana|pan[- ]african/i;
 function field(s,key){
@@ -23,14 +23,15 @@ async function videos(id,i){
  return [{clip,name,title,time,views,score:(views+1)/(hours+3)*Math.pow(.5,hours/72)*(match?2:1)}];
  });
 }
-async function news(topic){
- const data=await xml('https://news.google.com/rss/search?hl=en-CA&gl=CA&ceid=CA:en&q='+encodeURIComponent(audience+' '+topic+' when:14d'));
+async function news(topic,i){
+ const data=await xml('https://news.google.com/rss/search?hl=en-CA&gl=CA&ceid=CA:en&q='+encodeURIComponent((i===2?'':audience+' ')+topic+' when:14d'));
  const seen=new Set(),sources=new Set(),items=[];
  for(const s of data.split('<item>').slice(1)){
  const url=field(s,'link'),time=Date.parse(field(s,'pubDate')),title=field(s,'title'),key=title.split(' - ')[0].toLowerCase().slice(0,55),source=title.split(' - ').pop();
  if(!url.startsWith('https://news.google.com/')||!key||seen.has(key)||sources.has(source)||!(time<=Date.now()&&Date.now()-time<14*864e5))continue;
  seen.add(key);sources.add(source);items.push({url,time,title});if(items.length===4)break;
  }
+ if(i===0&&!items.length)return news('(spirituality OR meditation OR interfaith OR "Black church" OR Kwanzaa OR "African spirituality")',2);
  return items;
 }
 module.exports=async function(req,res){
