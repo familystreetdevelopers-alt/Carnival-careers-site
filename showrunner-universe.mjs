@@ -100,7 +100,22 @@ const hub = `<section id="creator-picks" aria-labelledby="cc-picks-title">
    const card=document.getElementById(location.hash.slice(1));
    if(card && root.contains(card) && card.closest("details"))card.closest("details").open=true;
  }
- reveal();window.addEventListener("hashchange",reveal);
+ // The existing show intro is inserted after routing and can shift deep links.
+ function land(){
+   reveal();
+   const target=document.getElementById(location.hash.slice(1));
+   if(!target || !root.contains(target))return;
+   let active=true;
+   const cancel=()=>{active=false};
+   const events=["wheel","touchstart","pointerdown","keydown"];
+   events.forEach(type=>window.addEventListener(type,cancel,{passive:true}));
+   for(const delay of [250,950,1800])setTimeout(()=>{
+     if(active && location.hash==="#"+target.id && Math.abs(target.getBoundingClientRect().top-130)>24)
+       target.scrollIntoView({block:"start",behavior:"instant"});
+     if(delay===1800)events.forEach(type=>window.removeEventListener(type,cancel));
+   },delay);
+ }
+ reveal();window.addEventListener("DOMContentLoaded",land);window.addEventListener("hashchange",land);
  root.addEventListener("click",async e=>{
    const btn=e.target.closest("button");if(!btn)return;
    const url=new URL("/",location.origin);
