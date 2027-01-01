@@ -43,7 +43,80 @@ const hook=[
 '</script>'
 ].join("\n");
 html=html.replace("</body>",hook+"\n</body>");
-// Final public financial-packet reconciliation for the Pembroke swap.\n// A C$860K acquisition-price difference does not prove any NOI or refinancing increase.\nhtml=html.replaceAll("2422 Queen","109 Pembroke");\nhtml=html.replaceAll("C$22,467,050","C$21,607,050");\nhtml=html.replaceAll("C$26,781,320","C$25,921,320");\nhtml=html.replaceAll("C$24,805,551","C$23,945,551");\nhtml=html.replace("current working control. Current named components include 109 Pembroke","illustrative carryover after a C$860,000 purchase-price reduction, pending re-underwriting. Current named components include 109 Pembroke");\nhtml=html.replace("For Queen to cover the entire Tournament subsidy independently, its annual debt payments and additional reserves would need to fit within the remaining C$67,849. Otherwise the PATH, East Bayfront or other verified portfolio income must supply the difference.","Pembroke has no verified NOI or independent Tournament subsidy capacity. Require rent roll, T12, DSCR and approved financing before allocating any operating surplus.");\nfs.writeFileSync(index,html);
+// Final public financial-packet reconciliation for the Pembroke swap.\n// A C$860K acquisition-price difference does not prove any NOI or refinancing increase.\nhtml=html.replaceAll("2422 Queen","109 Pembroke");\nhtml=html.replaceAll("C$22,467,050","C$21,607,050");\nhtml=html.replaceAll("C$26,781,320","C$25,921,320");\nhtml=html.replaceAll("C$24,805,551","C$23,945,551");\nhtml=html.replace("current working control. Current named components include 109 Pembroke","illustrative carryover after a C$860,000 purchase-price reduction, pending re-underwriting. Current named components include 109 Pembroke");\nhtml=html.replace("For Queen to cover the entire Tournament subsidy independently, its annual debt payments and additional reserves would need to fit within the remaining C$67,849. Otherwise the PATH, East Bayfront or other verified portfolio income must supply the difference.","Pembroke has no verified NOI or independent Tournament subsidy capacity. Require rent roll, T12, DSCR and approved financing before allocating any operating surplus.");\n
+// Creator links stay on the existing Show route. Only link to public originals.
+const sources = `Scope Caribbean|Caribbean talent directory|www.scopecaribbean.com/talent/
+Joybonline|Travel, beauty and everyday life|www.joybonline.com/
+Creator Camp|Independent film and festival videos|www.youtube.com/@creatorcamps
+FilmmakersWorld|Behind the camera|www.youtube.com/channel/UCEqzDUxA3AorMICyvNXS9uQ
+MOFILM|Short films for brands|www.mofilm.com/work
+Tongal|How audiences rediscovered Mole Man|tongal.com/blog/news/mole-man-finds-a-new-generation-of-fans-after-viral-rediscovery
+Stage 32|Making a first short film in five weeks|www.stage32.com/blog/from-idea-to-laurel-how-i-wrote-directed-produced-my-first-short-film-in-5-weeks-4164
+Passionfroot|Creators on Air interviews|podcasts.apple.com/us/podcast/creators-on-air/id1632214128
+AIR Media-Tech|How a DIY channel reached new viewers|air.io/en/creators-spotlight/how-a-home-diy-channel-earned-74951-in-six-months-on-msn
+Bobby Media|Filmmaker Agency roster|www.youtube.com/@thebobbymedia/videos
+James Reader|Filmmaker Agency roster|www.youtube.com/@JamesReader/videos
+Monarch and Rosa|NAM Network creators|youtube.com/@monarchandrosa
+Renzara Creative|Campaigns from Nigeria|www.renzaracreative.com/#work
+Diglancers|African creator campaigns|diglancers.com/case-studies/
+Colossal Influence|Treacle Tatts and Aura|www.colossalinfluence.com/treacle-tatts-aura-creator-partnership-case-study/
+UGC Era|Product videos and campaign results|ugcera.com/case-studies/
+Merpara|Creator campaign portfolio|www.merpara.com/work
+Rift Agency|Branded video portfolio|rift-agency.com/work
+Onside Collective|Talent directory|onsidecollective.com/talent/
+Cloutara|Gaming campaign with Nilo|www.cloutara.agency/case-studies/nilo/
+Cherry Pick Talent|Latest agency posts|www.instagram.com/cherrypicktalent/
+Untamed Agency|Multicultural creator features|www.instagram.com/untamedagencyla/
+Nomis Talent|Latest agency posts|www.instagram.com/nomistalent/`.split("\n").map(line=>line.split("|"));
+const cards = sources.map(([name,topic,url])=>{
+  const id = "watch-"+name.toLowerCase().replace(/[^a-z0-9]+/g,"-");
+  return `<article id="${id}"><a class="outbound" data-lane="creator" href="https://${url}" target="_blank" rel="noopener">${name} ↗<small>${topic}</small></a><button type="button" aria-label="Copy Carnival Careers link for ${name}">Copy link</button></article>`;
+});
+const hub = `<section id="creator-picks" aria-labelledby="cc-picks-title">
+<style>
+#creator-picks{background:#201525;color:white;padding:clamp(18px,4vw,42px);border-radius:24px;margin:0 0 28px;scroll-margin-top:125px}
+#creator-picks h2{color:white;font-size:clamp(28px,4vw,48px);margin:0 0 10px;line-height:1.1}
+#creator-picks p{font-size:16px;line-height:1.55;color:#eee6f2;margin:10px 0 18px}
+#creator-picks a,#creator-picks summary{color:#ffd15d;font-weight:800;cursor:pointer}
+#creator-picks summary{padding:16px 0 4px}
+#creator-picks .pick-grid{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));margin-top:16px}
+#creator-picks article{border:1px solid #ffffff40;padding:16px;border-radius:16px;scroll-margin-top:130px;display:flex;flex-direction:column;align-items:start;gap:8px}
+#creator-picks article:target{outline:3px solid #31d7b0}
+#creator-picks article a{font-size:19px;text-decoration:none}
+#creator-picks a:hover{text-decoration:underline}
+#creator-picks small{display:block;color:white;font-size:15px;font-weight:400;line-height:1.45;margin-top:5px}
+#creator-picks button{background:none;color:#66ebce;cursor:pointer;border:0;text-decoration:underline;padding:10px 0;font-size:14px;margin-top:auto}
+</style>
+<h2 id="cc-picks-title">Creator picks</h2>
+<p>Explore Caribbean talent, short films and life behind the camera. These independent picks open at the source. A listing doesn’t imply a partnership.</p>
+<a href="https://www.youtube.com/@famstreet3162" class="outbound" data-lane="fam-street" target="_blank" rel="noopener">Watch Fam Street on YouTube ↗</a>
+<p>Look for new Carnival Careers collaborations here after release. Use “Copy link” to share a pick on this page.</p>
+<div class="pick-grid">${cards.slice(0,3).join("")}</div>
+<details><summary>Explore ${cards.length-3} more picks</summary><div class="pick-grid">${cards.slice(3).join("")}</div></details>
+<script>
+(()=>{
+ const root=document.getElementById("creator-picks");
+ function reveal(){
+   const card=document.getElementById(location.hash.slice(1));
+   if(card && root.contains(card) && card.closest("details"))card.closest("details").open=true;
+ }
+ reveal();window.addEventListener("hashchange",reveal);
+ root.addEventListener("click",async e=>{
+   const btn=e.target.closest("button");if(!btn)return;
+   const url=new URL("/",location.origin);
+   url.searchParams.set("utm_source","creator_share");
+   url.searchParams.set("utm_medium","referral");
+   url.searchParams.set("utm_content",btn.parentElement.id);
+   url.hash=btn.parentElement.id;
+   try{await navigator.clipboard.writeText(url.href);btn.textContent="Copied!";setTimeout(()=>btn.textContent="Copy link",2000)}
+   catch{prompt("Copy this link",url.href)}
+ });
+})();
+</script></section>`;
+const watchMarker='<div class="show-watch-head">';
+if(!html.includes(watchMarker))throw new Error("Missing Watch Hub");
+if(!html.includes('id="creator-picks"'))html=html.replace(watchMarker,()=>hub+watchMarker);
+fs.writeFileSync(index,html);
 const redirect='<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Story | Carnival Careers</title><meta name="robots" content="noindex,follow"><link rel="canonical" href="https://carnival-careers-live-current.vercel.app/the-story.html"><meta http-equiv="refresh" content="0;url=/the-story.html"></head><body><p>Continue to <a href="/the-story.html">Story</a>.</p></body></html>';
 fs.writeFileSync(path.join(dist,"production-universe.html"),redirect);
 console.log("CC_ONE_STORY_READY",fs.statSync(path.join(dist,"the-story.html")).size);
