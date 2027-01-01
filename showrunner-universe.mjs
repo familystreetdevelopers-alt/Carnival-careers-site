@@ -90,8 +90,8 @@ const hub = `<section id="creator-picks" aria-labelledby="cc-picks-title">
 #creator-picks small{display:block;color:white;font-size:15px;font-weight:400;line-height:1.45;margin-top:5px}
 #creator-picks button{background:none;color:#66ebce;cursor:pointer;border:0;text-decoration:underline;padding:10px 0;font-size:14px;margin-top:auto}
 </style>
-<h2 id="cc-picks-title">Creator picks</h2>
-<p>Watch 28 videos from five channels here. Choose a video and press play. Portfolio links below open at the source. Listings don’t imply a partnership.</p>
+<h2 id="cc-picks-title">Diaspora watch</h2>
+<p>Caribbean culture, Black creators and stories from across the diaspora.</p>
 <div id="creator-player">
 <style>
 #creator-player{scroll-margin-top:125px;margin:18px auto 28px}
@@ -106,16 +106,25 @@ const hub = `<section id="creator-picks" aria-labelledby="cc-picks-title">
 #creator-player .actions{display:flex;gap:16px;align-items:center;flex-wrap:wrap;font-size:14px}
 @media(max-width:800px){#creator-player .screen{grid-template-columns:minmax(0,1fr)}#creator-player .queue{max-height:225px}}
 </style>
-<div class="screen">
+<p id="cc-rank">Creator picks</p><div class="screen">
 <div><iframe title="Creator video" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
 <h3 aria-live="polite"></h3>
 <div class="actions"><button type="button" id="cc-next-film">Next video →</button><button type="button" id="cc-share-film">Copy link</button><a target="_blank" rel="noopener">Open on YouTube ↗</a></div></div>
 <div class="queue" role="group" aria-label="Choose a video"></div></div>
+<style>
+#cc-headlines{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:24px;margin:24px 0}
+#cc-headlines a{display:block;padding:13px 0;border-top:1px solid #ffffff35;color:white;font-weight:600;text-decoration:none;line-height:1.45;overflow-wrap:anywhere}
+#cc-headlines small,#creator-player #cc-rank{color:#66ebce;font-size:14px}
+</style>
+<div id="cc-headlines"><section><h3>Spiritual life</h3><div></div></section><section><h3>Ideas shaping tomorrow</h3><div></div></section></div>
 <script>
 (()=>{
- const films=[["MAerst5LZxM","Bobby Media","How to Film Soccer Cinematically"],["HQ29GAYa_Jk","Creator Camp","Movies That Make You Feel Something"],["Pu1pQiIcW2M","filmmakersworld","Twisters Movie - Exclusive behind the scenes"],["ZcDdt0i7I5E","James Reader","I Wanted These Photos to Feel Like a Movie"],["qNzHvGqYfzk","Creator Camp","We Tried Touring a Movie Like a Band for 30 Days | Two Sleepy People"],["AEZl5nWzNkE","Bobby Media","How to Film Basketball Cinematically"],["xsRcq1W1kUU","filmmakersworld","Behind the scenes of “WINGS & WHEELS” ⚡️ Where sky and earth meld into one."],["rlqwiLE0iZA","Creator Camp","How The Next $100M Filmmakers Are Coming From Youtube | Kane Parsons & Wesley Wang At Camp Film Fest"],["jmgqkm2oU5I","MonarchAndrosa","STARDEW VALLEY: FIGHT FOR THE BRAINCELL"],["ZbIbDPy9iig","filmmakersworld","Constellation Live with director Michelle MacLaren, dop Markus Forderer, and Martin Goeres. Part1"],["2CarnN9SNZM","James Reader","Ranking Every Canon RF Lens Under £1,000"],["9BuCnF8LFWA","James Reader","DxO PhotoLab 10 Finally Adds What I've Been Waiting For"],["sj4wfgf9Xis","James Reader","Did Hasselblad Just Release a Masterpiece? – XCD 65E"],["k9EHieAE4No","James Reader","Canon RF 45mm F1.2 – The Honeymoon Is Over (1 Year Later)"],["gO5l4gRRo5k","James Reader","I Switched To The Sony FX5 For A Week (Canon User)"],["upQJQvZmzMw","Creator Camp","Two Sleepy People | TEASER"],["xI3pH4X1ZcU","Creator Camp","Two Sleepy People | Official Trailer (2026)"],["8HHjL-qzB4w","Creator Camp","Walking Away From the Dream Job..."],["cVlhE3DmjlY","MonarchAndrosa","LUCKIEST APOCALYPSE 3 GAME EVER | Phasmophobia Hardest In-Game Challenge Full Playthrough"],["QiodBLh6SeE","MonarchAndrosa","Phasophobia is broken by Alan Wake"],["6S-Zg34ndws","MonarchAndrosa","THE BURP OF DEATH - Phasmophobia"],["TI1jmTUSS2A","Bobby Media","Cinematic Soccer Short | Sony Fx6"],["Ygv6yce0l2o","Bobby Media","Cinematic Soccer Short | Sony Fx6"],["Sq6Y2Pbbb1U","Bobby Media","The Sports Videography Gear I Recommend"],["Gycg-LY45wk","Bobby Media","Camera Operation for Sports Videography"],["_ftggNGLJbA","filmmakersworld","Cine Gear 2024 - Live with Ted Sim, President of Aputure - part.2"],["ZqaymmUo8Bc","filmmakersworld","Cine Gear 2024 - Live with Ted Sim, President of Aputure - part.1"],["Hj8kbPJjWro","filmmakersworld","Constellation Live with director Michelle MacLaren, dop Markus Forderer, and Martin Goeres. Part2"]];
+ const archive=[["3Lc8i6FCnA4","Trini Jungle Juice","Kes at Trinidad Carnival 2026"],["KnLhT7CbJyI","Julie Mango","Living in Jamaica • Comedy sketches"],["RjGbWRyXY1s","Wode Maya","Building bridges across the African diaspora"],["MAerst5LZxM","Bobby Media","How to Film Soccer Cinematically"],["HQ29GAYa_Jk","Creator Camp","Movies That Make You Feel Something"],["Pu1pQiIcW2M","filmmakersworld","Twisters Movie - Exclusive behind the scenes"],["ZcDdt0i7I5E","James Reader","I Wanted These Photos to Feel Like a Movie"],["qNzHvGqYfzk","Creator Camp","We Tried Touring a Movie Like a Band for 30 Days | Two Sleepy People"],["AEZl5nWzNkE","Bobby Media","How to Film Basketball Cinematically"],["xsRcq1W1kUU","filmmakersworld","Behind the scenes of “WINGS & WHEELS” ⚡️ Where sky and earth meld into one."],["rlqwiLE0iZA","Creator Camp","How The Next $100M Filmmakers Are Coming From Youtube | Kane Parsons & Wesley Wang At Camp Film Fest"],["jmgqkm2oU5I","MonarchAndrosa","STARDEW VALLEY: FIGHT FOR THE BRAINCELL"],["ZbIbDPy9iig","filmmakersworld","Constellation Live with director Michelle MacLaren, dop Markus Forderer, and Martin Goeres. Part1"],["2CarnN9SNZM","James Reader","Ranking Every Canon RF Lens Under £1,000"],["9BuCnF8LFWA","James Reader","DxO PhotoLab 10 Finally Adds What I've Been Waiting For"],["sj4wfgf9Xis","James Reader","Did Hasselblad Just Release a Masterpiece? – XCD 65E"],["k9EHieAE4No","James Reader","Canon RF 45mm F1.2 – The Honeymoon Is Over (1 Year Later)"],["gO5l4gRRo5k","James Reader","I Switched To The Sony FX5 For A Week (Canon User)"],["upQJQvZmzMw","Creator Camp","Two Sleepy People | TEASER"],["xI3pH4X1ZcU","Creator Camp","Two Sleepy People | Official Trailer (2026)"],["8HHjL-qzB4w","Creator Camp","Walking Away From the Dream Job..."],["cVlhE3DmjlY","MonarchAndrosa","LUCKIEST APOCALYPSE 3 GAME EVER | Phasmophobia Hardest In-Game Challenge Full Playthrough"],["QiodBLh6SeE","MonarchAndrosa","Phasophobia is broken by Alan Wake"],["6S-Zg34ndws","MonarchAndrosa","THE BURP OF DEATH - Phasmophobia"],["TI1jmTUSS2A","Bobby Media","Cinematic Soccer Short | Sony Fx6"],["Ygv6yce0l2o","Bobby Media","Cinematic Soccer Short | Sony Fx6"],["Sq6Y2Pbbb1U","Bobby Media","The Sports Videography Gear I Recommend"],["Gycg-LY45wk","Bobby Media","Camera Operation for Sports Videography"],["_ftggNGLJbA","filmmakersworld","Cine Gear 2024 - Live with Ted Sim, President of Aputure - part.2"],["ZqaymmUo8Bc","filmmakersworld","Cine Gear 2024 - Live with Ted Sim, President of Aputure - part.1"],["Hj8kbPJjWro","filmmakersworld","Constellation Live with director Michelle MacLaren, dop Markus Forderer, and Martin Goeres. Part2"]];
  const box=document.getElementById('creator-player'), frame=box.querySelector('iframe'), queue=box.querySelector('.queue');
- let current=0,visible=false;
+ let current=0,visible=false,films=archive.slice(),locked=false;
+ const sharedClip=new URLSearchParams(location.search).get('clip');
+ const lists=box.querySelectorAll('#cc-headlines section div');
+ const status=document.getElementById('cc-rank');
  function mount(){
    if(visible && box.closest('.page').classList.contains('active')){
      const url='https://www.youtube-nocookie.com/embed/'+films[current][0]+'?playsinline=1';
@@ -123,7 +132,7 @@ const hub = `<section id="creator-picks" aria-labelledby="cc-picks-title">
    }
  }
  function select(i,focus=false){
-   current=i;
+   if(focus)locked=true;current=i;
    const [id,name,title]=films[i];
    frame.title=name+' — '+title;
    box.querySelector('h3').textContent=frame.title;
@@ -134,12 +143,58 @@ const hub = `<section id="creator-picks" aria-labelledby="cc-picks-title">
    mount();
    if(focus){box.scrollIntoView({block:'start'});frame.focus({preventScroll:true})}
  }
- films.forEach((row,i)=>{
+ function render(){queue.replaceChildren();films.forEach((row,i)=>{
    const btn=document.createElement('button'),label=document.createElement('b');
    btn.type='button';label.textContent=(i+1)+' / '+row[1];
    btn.append(label,document.createTextNode(row[2]));btn.onclick=()=>select(i,true);queue.append(btn);
  });
- select(Math.max(0,films.findIndex(r=>r[0]===new URLSearchParams(location.search).get('clip'))));
+ }
+ const stamp=t=>new Date(t).toLocaleString('en-CA',{month:'short',day:'numeric',hour:'numeric',minute:'2-digit'});
+ const valid=id=>typeof id==='string'&&id.length===11&&/^[a-zA-Z0-9_-]+$/.test(id);
+ function headlines(i,items,time){
+   const list=lists[i];list.replaceChildren();
+   for(const item of items){
+     if(!item.url.startsWith('https://news.google.com/'))continue;
+     const a=document.createElement('a'),date=document.createElement('small');
+     a.href=item.url;a.target='_blank';a.rel='noopener noreferrer';a.textContent=item.title;
+     date.textContent=stamp(item.time);a.append(date);list.append(a);
+   }
+   const note=document.createElement('small');
+   note.textContent=list.children.length?'Checked '+stamp(time):'Headlines temporarily unavailable';
+   list.append(note);
+   if(!items.length){
+     const a=document.createElement('a');a.href='https://news.google.com/search?q='+encodeURIComponent(i?'Caribbean OR African diaspora innovation technology':'Caribbean OR African diaspora spirituality faith');
+     a.target='_blank';a.rel='noopener';a.textContent='Browse coverage on Google News ↗';list.append(a);
+   }
+ }
+ function populate(rows,time){
+   if(loaded && frame.hasAttribute('src'))locked=true;
+   const previous=films[current], fresh=rows.filter(v=>valid(v.clip));
+   const ranked=fresh.some(v=>v.views>0);
+   status.textContent=fresh.length?(ranked?'Trending across featured channels · Views per hour, recency and cultural relevance':'Recent uploads')+' · '+stamp(time):'Creator picks';
+   const next=fresh.map(v=>[v.clip,v.name,v.title]);
+   const ids=new Set(next.map(r=>r[0]));
+   films=next.concat(archive.filter(r=>!ids.has(r[0])));
+   const wanted=locked?previous[0]:sharedClip;
+   if(valid(wanted)&&!films.some(r=>r[0]===wanted))films.push(locked?previous:[wanted,'YouTube','Shared video']);
+   render();select(Math.max(0,films.findIndex(r=>r[0]===wanted)));
+ }
+ let busy=false,loaded=false;
+ populate([],0);lists.forEach((_,i)=>headlines(i,[],0));
+ async function refresh(){
+   if(busy||document.hidden)return;busy=true;
+   try{
+     const response=await fetch('/api/diaspora',{signal:AbortSignal.timeout(9500)});
+     if(!response.ok)throw Error();
+     const data=await response.json();
+     if(data.clips.length||!loaded){populate(data.clips,data.updated);loaded=true}
+     else status.textContent='Previous video picks · Refresh delayed';
+     lists.forEach((_,i)=>headlines(i,data.stories[i],data.updated));
+   }catch{status.textContent='Saved video picks · Refresh delayed'}
+   finally{busy=false}
+ }
+ window.addEventListener('blur',()=>{if(document.activeElement===frame)locked=true});
+ refresh();setInterval(refresh,900000);document.addEventListener('visibilitychange',refresh);
  new IntersectionObserver(entries=>{visible=entries[0].isIntersecting;if(visible){mount();const item=queue.children[current];queue.scrollTop+=item.getBoundingClientRect().top-queue.getBoundingClientRect().top-1}},{rootMargin:'200px'}).observe(box);
  new MutationObserver(()=>{if(!box.closest('.page').classList.contains('active'))frame.removeAttribute('src');else mount()}).observe(box.closest('.page'),{attributes:true,attributeFilter:['class']});
  box.querySelector('#cc-next-film').onclick=()=>select((current+1)%films.length,true);
